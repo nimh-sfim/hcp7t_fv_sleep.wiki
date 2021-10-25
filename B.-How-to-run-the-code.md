@@ -47,7 +47,7 @@ Notebook ```N03_LabelRestRuns``` will label runs with eyes closed less than 95% 
 
 | Figure 1                                                              | Figure 4                                                               |
 |-----------------------------------------------------------------------|------------------------------------------------------------------------|
-| <img src='./Notebooks/figures/Figure01_ScanGroups.png' width="500" /> | <img src='./Notebooks/figures/Figure04_runsECperTR.png' width="500" /> |
+| <img src='../Notebooks/figures/Figure01_ScanGroups.png' width="500" /> | <img src='../Notebooks/figures/Figure04_runsECperTR.png' width="500" /> |
 
 ** Identify Long Segments of Eye Closure and Eye Opening
 
