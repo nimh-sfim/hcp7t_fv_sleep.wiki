@@ -45,9 +45,10 @@ Notebook ```N02_ET-Preprocessing``` does all the pre-processing of the ET data a
 
 Notebook ```N03_LabelRestRuns``` will label runs with eyes closed less than 95% of the time as "awake" and runs with eyes closed between 20% and 90% as "drwosy". The rest of the runs will be discarded. Those labels will be used in many subsequent analyses. This notebook also generates main figures 1 and 4.
 
+
 | Figure 1                                                              | Figure 4                                                               |
 |-----------------------------------------------------------------------|------------------------------------------------------------------------|
-| <img src='../Notebooks/figures/Figure01_ScanGroups.png' width="500" /> | <img src='../Notebooks/figures/Figure04_runsECperTR.png' width="500" /> |
+| [[/images/Figure01_ScanGroups.png|alt="Scan Groups"]] | [[/images/Figure04_runsECperTR.png|alt="RunsECperTR"]] |
 
 ** Identify Long Segments of Eye Closure and Eye Opening
 
