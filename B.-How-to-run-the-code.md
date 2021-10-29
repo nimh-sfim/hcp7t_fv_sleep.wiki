@@ -86,3 +86,7 @@ Some important considerations here:
 * RapidTide generates a lot of outputs. We will delete most of them (as we don't use them).
 * We will only keep (and report) results for p<0.05.
 * Group-level results only take into account voxels for which at least half the sample showed significance (RapidTide).
+
+| Figure 8 |
+|----------|
+| [[/imaged/Fig08_RapidTide_results.png]]|
