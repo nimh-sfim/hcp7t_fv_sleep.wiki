@@ -98,3 +98,11 @@ Notebooks ```N08_mPP_Peridiogram_FullRun``` will generate the swarm file to comp
 | Figure 5 - Panel A |
 |--------------------|
 | [[/images/Fig05_PanelA.png]] |
+
+## Segment-Level PSD: Differences between Eyes Open and Eyes Closed Segments
+
+Notebook ```N09_mPP_Peridiogram_Segments``` compute spectrograms for all continuous segments of eye closure and eye opening lasting at least 60 seconds. It also does the statistics to look for significant differences across segment types and generated Panel B for Figure 5.
+
+| Figure 5 - Panel B |
+|--------------------|
+| [[/images/Fig05_PanelB.png]] |
