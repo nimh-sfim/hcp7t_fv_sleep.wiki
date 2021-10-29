@@ -90,3 +90,11 @@ Some important considerations here:
 | Figure 8 |
 |----------|
 | [[/images/Fig08_RapidTide_results.png]]|
+
+## Scan-Level PSD: Differences between Awake and Drowsy Scans
+
+Notebooks ```N08_mPP_Peridiogram_FullRun``` will generate the swarm file to compute Power Spectral Density of all 404 scans using the Welch method. In addition, it will generate the group-level results where we compare for which frequencies we can observe a significant difference in PSD between Awake and Drowsy scans. This is reported as Panel A of Figure 5.
+
+| Figure 5 - Panel A |
+|--------------------|
+| [[/images/Fig05_PanelA.png]] |
