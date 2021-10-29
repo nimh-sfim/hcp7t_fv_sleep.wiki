@@ -89,4 +89,4 @@ Some important considerations here:
 
 | Figure 8 |
 |----------|
-| [[/imaged/Fig08_RapidTide_results.png]]|
+| [[/images/Fig08_RapidTide_results.png]]|
