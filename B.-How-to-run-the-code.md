@@ -76,3 +76,13 @@ Notebook ```N06_mPP_postProcessing.CreateSwarm``` will run a few different pre-p
 * ```${RUN}_Behzadi_COMPCOR.nii.gz``` | COMPCOR Pipeline:  Blur (4mm) + Scaling + Regression (motion + 1st der mot + legendre 5 + 5 PCAs CSF & WM) + Bandpass [0.01 - 0.1Hz].
 
 > NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
+
+## Rapidtide: lag-maps and cross-correlation results.
+
+Notebooks ```N07_RapidTide.CreateSwarm``` will generate swarm files to run rapidtide on all 404 runs separately. In addition this notebook also contains the code to aggregate RapidTide results at the group level. Finally, it also contains the code to generate all the components that are part of Figure 8 (original submission).
+
+Some important considerations here:
+
+* RapidTide generates a lot of outputs. We will delete most of them (as we don't use them).
+* We will only keep (and report) results for p<0.05.
+* Group-level results only take into account voxels for which at least half the sample showed significance (RapidTide).
