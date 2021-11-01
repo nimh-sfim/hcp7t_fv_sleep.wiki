@@ -114,3 +114,11 @@ Notebooks ```N10_mPP_Spectrogram.CreateSwarm``` and ```N11_mPP_Scan_Spectrogram_
 | Figure 3 | Figure 6 |
 |----------|----------|
 |[[/images/Fig03_PSDexplanation.png]]|[[/images/Fig06_PSDacrossTime.png]]|
+
+## Correlation with the rest of the brain
+
+Notebook ```N12_mPP_CorrMaps_Segments``` computes correlation between the FV signal and every other brain voxel. It does this separately for periods of eye opening and eye closure lasting more than 60 seconds. It also generates figure 07. This notebook contains information about AFNI commands that you will need to run on a console in order to get the different elements that form figure 07.
+
+| Figure 7 |
+|----------|
+|[[/images/Fig07_BrainMaps.png]]|
