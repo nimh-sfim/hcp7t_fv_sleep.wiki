@@ -25,3 +25,22 @@ Here, we use the 200 ROI version of the Scheffer Atlas (https://github.com/Thoma
 4. Write down the path to the local Schaefer Atlas folder, as you will need it in Step 1 of "How to run this code" below.
 
 > NOTE: By following this naming convention, it should be easy to use other atlases 
+
+## NBS v1.2 Installation
+
+1. Create a folder where you will download the software
+
+```bash
+cd /data/SFIMJGC_HCP7T/
+mkdir hcp7t_fv_env_extraSW
+cd hcp7t_fv_env_extraSW
+```
+
+2. Download NBS v1.2 from https://www.nitrc.org/projects/nbs and place it in the folder you just created
+
+3. Unzip the downloaded ZIP file
+
+```bash
+cd /data/SFIMJGC_HCP7T/hcp7t_fv_env_extraSW
+unzip NBS1.2.zip
+```
