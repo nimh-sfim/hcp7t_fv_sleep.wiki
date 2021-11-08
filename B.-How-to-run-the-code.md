@@ -147,3 +147,11 @@ Notebook ```N13_FCMatrix_Schaefer200.CreateSwarm``` computes static FC matrices 
 | Figure 12 - Brain Net Viewer Results |
 |-------------------------------|
 |[[/images/NBS_SampleResult.png]]|
+
+## Logistic Regression - Prediction based on GSamplitude or PSDsleep
+
+Notebook ```N14_LogisticRegression``` perform the logistic regression analyses reported on Figure 11, and produces the figure.
+
+| Figure 11 |
+|-----------|
+|[[/images/Fig11_LogisticRegression.png]]|
