@@ -113,11 +113,16 @@ Notebooks ```N10_mPP_Spectrogram.CreateSwarm``` and ```N11_mPP_Scan_Spectrogram_
 
 * Figure 3 which is used as an example of how these analyses were conducted
 * Figure 6 which shows how the PSD in the sleep band increases over scan time for drowsy scans but not for awake scans.
+* Figure 9 which shows statistical differences in GSamplitude and PSDsleep between scan and segment types
 * Figure 10 which shows the ranking of scans based on PSDsleep and Global Signal (GS)
 
 | Figure 3 | Figure 6 |
 |----------|----------|
 |[[/images/Fig03_PSDexplanation.png]]|[[/images/Fig06_PSDacrossTime.png]]|
+
+| Figure 9 |
+|----------|
+|[[/images/Fig09_StatDiff_PSDsleep_GSamplitude.png]]|
 
 | Figure 10 |
 |-----------|
