@@ -109,11 +109,18 @@ Notebook ```N09_mPP_Peridiogram_Segments``` compute spectrograms for all continu
 
 ## Spectrogram (PSD over time) Analyses
 
-Notebooks ```N10_mPP_Spectrogram.CreateSwarm``` and ```N11_mPP_Scan_Spectrogram_Results``` were used to conduct spectrogram analyses on the FV signal. First, notebook ```N10_mPP_Spectrogram.CreateSwarm``` creates the swarm jobs that will compute the spectrogram and average PSD in sleep in control band for all 404 runs. Next, notebook ```N11_mPP_Scan_Spectrogram_Results``` will use these results to generate two manuscript figures: Figure 3 which is used as an example of how these analyses were conducted, and Figure 6 which shows how the PSD in the sleep band increases over scan time for drowsy scans but not for awake scans.
+Notebooks ```N10_mPP_Spectrogram.CreateSwarm``` and ```N11_mPP_Scan_Spectrogram_Results``` were used to conduct spectrogram analyses on the FV signal. First, notebook ```N10_mPP_Spectrogram.CreateSwarm``` creates the swarm jobs that will compute the spectrogram and average PSD in sleep in control band for all 404 runs. Next, notebook ```N11_mPP_Scan_Spectrogram_Results``` will use these results to generate three manuscript figures: 
+
+* Figure 3 which is used as an example of how these analyses were conducted
+* Figure 6 which shows how the PSD in the sleep band increases over scan time for drowsy scans but not for awake scans.
+* Figure 10 which shows the ranking of scans based on PSDsleep and Global Signal (GS)
 
 | Figure 3 | Figure 6 |
 |----------|----------|
 |[[/images/Fig03_PSDexplanation.png]]|[[/images/Fig06_PSDacrossTime.png]]|
+
+| Figure 10 |
+|[[/images/Fig10_ScanRakings.png]]|
 
 ## Correlation with the rest of the brain
 
