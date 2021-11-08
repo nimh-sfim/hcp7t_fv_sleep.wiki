@@ -120,6 +120,7 @@ Notebooks ```N10_mPP_Spectrogram.CreateSwarm``` and ```N11_mPP_Scan_Spectrogram_
 |[[/images/Fig03_PSDexplanation.png]]|[[/images/Fig06_PSDacrossTime.png]]|
 
 | Figure 10 |
+|-----------|
 |[[/images/Fig10_ScanRakings.png]]|
 
 ## Correlation with the rest of the brain
