@@ -137,8 +137,8 @@ Notebook ```N13_FCMatrix_Schaefer200.CreateSwarm``` computes static FC matrices 
 
 | Figure 12 - Dashboard Results |
 |-------------------------------|
-|[[./images/N13_FC_Dashboard.png]]|
+|[[/images/N13_FC_Dashboard.png]]|
 
 | Figure 12 - Brain Net Viewer Results |
 |-------------------------------|
-|[[./images/NBS_SampleResult.png]]|
+|[[/images/NBS_SampleResult.png]]|
