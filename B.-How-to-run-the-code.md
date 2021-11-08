@@ -130,3 +130,15 @@ Notebook ```N12_mPP_CorrMaps_Segments``` computes correlation between the FV sig
 | Figure 7 |
 |----------|
 |[[/images/Fig07_BrainMaps.png]]|
+
+## Difference in FC matrices between Awake and Drowsy (with and without removal of physio noise)
+
+Notebook ```N13_FCMatrix_Schaefer200.CreateSwarm``` computes static FC matrices for Awake and Drowsy scans using different pre-processing pipelines. It presents these results in a dashboard. We take screen captures from this dashboard to generate panels in Figure 12. In addition, the notebook contains instructions on how to run Network-based Statistics (NBS) Analyses to detect changes in connectivity depending on how we try to account for the fluctuations of interest. Finally, it also provides instructions on how to load NBS results into BrainNetViewer to generate additional panels for Figure 12.
+
+| Figure 12 - Dashboard Results |
+|-------------------------------|
+|[[./images/N13_FC_Dashboard.png]]|
+
+| Figure 12 - Brain Net Viewer Results |
+|-------------------------------|
+|[[./images/NBS_SampleResult.png]]|
