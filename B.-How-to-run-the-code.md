@@ -55,7 +55,13 @@ Notebook ```N03a_LabelScans_DrowsyAwake``` will label runs with eyes closed less
 
 This operation is also conducted by notebook ```N03a_LabelScans_DrowsyAwake```. This notebook generates two pickle files ```Resources/EC_Segments_Info.pkl``` and ```Resources/EO_Segments_Info.pkl``` that contain information about every single EC and EO segment. Such information includes, among others, a unique identifier per segment (used to name files), segment onset, segment offset and segment duration.
 
+## Inflow-Profile Analyses
 
+To ensure the fluctuations observed here are of the same etiology as those reported by Fultz et al., we decided to look at across-slice intensity profiles using a subset of un-preprocessed scans. Those scans are characterized by low motion and long periods of eye closure. Notebook ```N03c_Inflow_Profile_Analysis``` and associated N03c files perform these set of analysis. They also contain the code to generate Figure 2.
+
+| Figure 2 |
+| -------- |
+| [[/images/Figure02_InflowProfile.png]] |
 
 ## Pre-process ROIs and Mask
 
