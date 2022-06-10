@@ -61,7 +61,7 @@ To ensure the fluctuations observed here are of the same etiology as those repor
 
 | Figure 2 |
 | -------- |
-| [[/images/Figure02_InflowProfile.png]] |
+| [[/images/NIMG-22-628-R2_Figure02.png]] |
 
 ## Pre-process ROIs and Mask
 
