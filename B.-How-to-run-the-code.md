@@ -27,11 +27,13 @@ To run this code you will need two separate conda environments:
 
 ## Download HCP data from XNAT
 
-Notebook ```N00_DownloadDataFromHCPXNAT``` contains the necessary code to downlaod all necessary data files from XNAT Central.
+Notebook ```N00_DownloadDataFromHCPXNAT``` contains the necessary code to downlaod most necessary data files from XNAT Central.
 
 This notebook used the ```pyxant_env``` environment.
 
 Many cells on this notebook will take a long time (over one hour). Be ready for that with a nice cup of coffee.
+
+In addition, for the purpose of running HAPPY and looking at across-slice amplitude profile, we also need to download the raw, un-preprocessed data. This is done via Notebook ```N03b_DownloadOrig```.
 
 ## Perform Basic QA
 
@@ -43,15 +45,17 @@ Notebook ```N02_ET-Preprocessing``` does all the pre-processing of the ET data a
 
 ## Generate scan labels (Drowsy / Awake) | Figure 1
 
-Notebook ```N03a_LabelRestRuns``` will label runs with eyes closed less than 95% of the time as "awake", and runs with eyes closed between 20% and 90% as "drwosy". The rest of the runs will be discarded. Those labels will be used in many subsequent analyses. This notebook also generates main figures 1 and 3.
+Notebook ```N03a_LabelScans_DrowsyAwake``` will label runs with eyes closed less than 95% of the time as "awake", and runs with eyes closed between 20% and 90% as "drwosy". The rest of the runs will be discarded. Those labels will be used in many subsequent analyses. This notebook also generates main figures 1 and 3.
 
 | Figure 1                                                              | Figure 3                                                               |
 |-----------------------------------------------------------------------|------------------------------------------------------------------------|
 | [[/images/Figure01_ScanGroups.png]] | [[/images/Figure04_runsECperTR.png]] |
 
-** Identify Long Segments of Eye Closure and Eye Opening
+## Identify Long Segments of Eye Closure and Eye Opening
 
-This operation is also conducted by notebook ```N03_LabelRestRuns```. This notebook generates two pickle files ```Resources/EC_Segments_Info.pkl``` and ```Resources/EO_Segments_Info.pkl``` that contain information about every single EC and EO segment. Such information includes, among others, a unique identifier per segment (used to name files), segment onset, segment offset and segment duration.
+This operation is also conducted by notebook ```N03a_LabelScans_DrowsyAwake```. This notebook generates two pickle files ```Resources/EC_Segments_Info.pkl``` and ```Resources/EO_Segments_Info.pkl``` that contain information about every single EC and EO segment. Such information includes, among others, a unique identifier per segment (used to name files), segment onset, segment offset and segment duration.
+
+
 
 ## Pre-process ROIs and Mask
 
