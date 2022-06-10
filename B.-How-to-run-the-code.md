@@ -63,9 +63,18 @@ To ensure the fluctuations observed here are of the same etiology as those repor
 | -------- |
 | [[/images/NIMG-22-628-R2_Figure02.png]] |
 
-## Pre-process ROIs and Mask
+## Create Masks and Average Images for visualizations
 
-Next, notebook ```N04_Preprocess_mask_and_ROIs``` will create a series of subject specific masks used in subsequent analyses. Those include subject specific GM ribbon, WM, V4, lateral ventricles (Vl) and the Schaefer Atlas (200 ROIs) constrained to the subject's GM ribbon.
+Next, notebook ```N03d_Extract_ROI_TS.CreateSwarm``` will create the following outputs:
+
+* ```DATA_DIR/ALL``` folder where to output files
+* ```ALL_T1w_restore_brain.nii.gz```: average of all T1s
+* ```ALL_T2w_restore_brain.nii.gz```: average of all T2s
+* ```ALL_EPI_firstvols.nii.gz```: average of the first volume of all rest scans in MNI space
+* ```ALL_ROI.V4.mPP.nii.gz```:   group-level FV mask.
+* ```ALL_ROI.V4lt.mPP.nii.gz```: group-level lower half of FV mask.
+
+In addition, this notebook will also extract the representative FV timeseries using the FV masks. 
 
 > NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
 
