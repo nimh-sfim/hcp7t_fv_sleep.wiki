@@ -74,13 +74,13 @@ Next, notebook ```N03d_Extract_ROI_TS.CreateSwarm``` will create the following o
 * ```ALL_ROI.V4.mPP.nii.gz```:   group-level FV mask.
 * ```ALL_ROI.V4lt.mPP.nii.gz```: group-level lower half of FV mask.
 
-In addition, this notebook will also extract the representative FV timeseries using the FV masks. 
+In addition, this notebook will also create all necessary batch jobs to extract representative timeseries for the different versions of the FV mask, but also for the global signal and eroded WM. It will do this using the minimally preprocessed data. 
 
 > NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
 
-## Extract Representative FV, Lat Vent, WM, GM and Global Signal
+## Analysis of Potential Partial Volume effects
 
-Notebook ```N05_Extract_ROI_TS``` will extract representative timeseries for a few tissue compartments directly from the minimally pre-processed data. The only step prior to extracting the time-series is to convert each voxel timeseries into signal percent units.
+Comparison of representative timeseries obtain on original data using manually drawn ROIs vs. minimally pre-processed data using the group average FV mask were conducted using notebook ```N03e_PartialVolumeEffects```.
 
 > NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
 
