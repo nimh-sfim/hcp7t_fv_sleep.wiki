@@ -84,6 +84,18 @@ Comparison of representative timeseries obtain on original data using manually d
 
 > NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
 
+## Extraction of Cardiac Traces and their analyses
+
+Because physiological traces are not available for this portion of the HCP dataset, we relied on the software package "HAPPY" to extract them directly from the fMRI data. This is done via notebook ```N04a_Run_Happy`` and associated files. Notebook ```N04a_Run_Happy``` is also where we generate supplementary figure 2.
+
+Once cardiac traces are available, spectral analyses of those and statistical comparisons reported in figure 4 were conducted with notebook ```N04b_CardiacSignal_Analyses```
+
+| Figure X | Supp. Fig. 2 |
+|----------| -------------|
+| [[/images/Revision1_Figure04.png]]     | [[/images/Revision1_SuppFigure02.png]]         |
+ 
+
+
 ## Run pre-processing steps beyond mPP
 
 Notebook ```N06_mPP_postProcessing.CreateSwarm``` will run a few different pre-processing pipelines described in the manuscript (i.e., basic, compcor). In particular, the following outputs are generated
