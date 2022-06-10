@@ -94,7 +94,19 @@ Once cardiac traces are available, spectral analyses of those and statistical co
 |----------| -------------|
 | [[/images/Revision1_Figure04.png]]     | [[/images/Revision1_SuppFigure02.png]]         |
  
+## Create additional subject-specific masks
 
+Notebooks ```N05a_Preproc_ROIs_STEP01``` and ```N05a_Preproc_ROIs_STEP02``` will create a series of subject-specific masks that will be used in subsequent analyses. These include:
+
+* ```ROI.WM_e2.nii.gz```: WM eroded mask
+* ```ROI.Va_e.mPP.nii.gz```: eroded ventricular system mask
+* ```ROI.compcorr.mPP.nii.gz```: mask used for CompCor method (e.g., extraction of physiological regressors)
+* ```ROI.GM_e.mPP.nii.gz```: eroded GM mask
+* ```ROI.FB_e.mPP.nii.gz```: eroded full brain mask
+
+Finally, these notebooks are also in charge of creating the final version of the 7 Network Schaeffer atlas that only contains ROIs sufficiently covered by the FOV of all scans. This is mostly done in STEP02.
+
+> NOTE: This part of the analyses rely on AFNI and scripts are designed to be run in a parallel computer cluster. They may need to be modified for your own computing environment.
 
 ## Run pre-processing steps beyond mPP
 
