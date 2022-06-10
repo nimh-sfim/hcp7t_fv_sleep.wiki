@@ -86,11 +86,11 @@ Comparison of representative timeseries obtain on original data using manually d
 
 ## Extraction of Cardiac Traces and their analyses
 
-Because physiological traces are not available for this portion of the HCP dataset, we relied on the software package "HAPPY" to extract them directly from the fMRI data. This is done via notebook ```N04a_Run_Happy`` and associated files. Notebook ```N04a_Run_Happy``` is also where we generate supplementary figure 2.
+Because physiological traces are not available for this portion of the HCP dataset, we relied on the software package "HAPPY" to extract them directly from the fMRI data. This is done via notebook ```N04a_Run_Happy``` and associated files. Notebook ```N04a_Run_Happy``` is also where we generate supplementary figure 2.
 
 Once cardiac traces are available, spectral analyses of those and statistical comparisons reported in figure 4 were conducted with notebook ```N04b_CardiacSignal_Analyses```
 
-| Figure X | Supp. Fig. 2 |
+| Figure 4 | Supp. Fig. 2 |
 |----------| -------------|
 | [[/images/Revision1_Figure04.png]]     | [[/images/Revision1_SuppFigure02.png]]         |
  
